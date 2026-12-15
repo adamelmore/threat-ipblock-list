@@ -227,3 +227,6 @@
 162.243.227.96 # dag=THREAT|orig=2026-12-13|last=2026-12-13|cnt=1
 206.189.179.17 # dag=THREAT|orig=2026-12-13|last=2026-12-13|cnt=1
 2604:a880:400:d1:0:5:9b9f:7001 # dag=THREAT|orig=2026-12-13|last=2026-12-13|cnt=1
+162.243.119.84 # dag=THREAT|orig=2026-12-15|last=2026-12-15|cnt=1
+20.115.213.89 # dag=THREAT|orig=2026-12-15|last=2026-12-15|cnt=1
+34.138.153.31 # dag=THREAT|orig=2026-12-15|last=2026-12-15|cnt=1
