@@ -232,3 +232,4 @@
 34.138.153.31 # dag=THREAT|orig=2026-12-15|last=2026-12-15|cnt=1
 142.93.15.167 # dag=THREAT|orig=2026-12-16|last=2026-12-16|cnt=1
 159.89.135.129 # dag=THREAT|orig=2026-12-16|last=2026-12-16|cnt=1
+142.93.59.62 # dag=THREAT|orig=2026-12-17|last=2026-12-17|cnt=1
