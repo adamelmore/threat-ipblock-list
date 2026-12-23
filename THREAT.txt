@@ -240,3 +240,6 @@
 34.4.40.87 # dag=THREAT|orig=2026-12-21|last=2026-12-21|cnt=1
 35.209.28.118 # dag=THREAT|orig=2026-12-21|last=2026-12-21|cnt=1
 34.96.50.99 # dag=THREAT|orig=2026-12-22|last=2026-12-22|cnt=1
+136.124.33.154 # dag=THREAT|orig=2026-12-23|last=2026-12-23|cnt=1
+136.85.185.130 # dag=THREAT|orig=2026-12-23|last=2026-12-23|cnt=1
+34.20.195.188 # dag=THREAT|orig=2026-12-23|last=2026-12-23|cnt=1
